@@ -1,0 +1,24 @@
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Hugging Face & Training
+test_trainer/
+hub/
+models/
+*.bin
+*.safetensors
+
+# Data
+data/
+
+# Environments
+ai_vision/
+.env
+
+# System
+.DS_Store
+Thumbs.db
